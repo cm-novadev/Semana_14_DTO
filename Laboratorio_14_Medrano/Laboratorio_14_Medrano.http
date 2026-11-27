@@ -1,0 +1,6 @@
+@Laboratorio_14_Medrano_HostAddress = http://localhost:5209
+
+GET {{Laboratorio_14_Medrano_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
